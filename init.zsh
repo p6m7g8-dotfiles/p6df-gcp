@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Installs the Google Cloud SDK and oauth2l, with gcloud login, config and token helpers and a prompt segment.
 ######################################################################
 #<
 #

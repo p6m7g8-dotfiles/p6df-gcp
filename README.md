@@ -17,7 +17,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Installs the Google Cloud SDK and oauth2l, with gcloud login, config and token helpers and a prompt segment.
 
 ## Contributing
 
